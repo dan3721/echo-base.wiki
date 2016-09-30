@@ -1,4 +1,4 @@
-Love 'em or hate 'em but, these are many of the tools I utilize.
+Love 'em or hate 'em but, these are the tools I use regularly.
 
 * [IntelliJ](https://www.jetbrains.com/idea/) Yeah I use Eclipse too but, I find IntelliJ just plain does things better
 * [Project Lombok](https://projectlombok.org/) Just gimme my POJOs; I'm willing to accept the whole code generation thing
