@@ -46,7 +46,7 @@
 		@AllArgsConstructor
 		public static abstract class Foo {
 
-			protected String a;
+			protected String a; // make me protected!
 
 			@Data
 			@EqualsAndHashCode(callSuper = false)
@@ -54,8 +54,8 @@
 
 				private String b;
 
-				@Builder(toBuilder = true)
-				private Bar(String a, String b) {
+				@Builder(toBuilder = true) // implement the all args constructor and place the @Builder annotation on it
+				private Bar(String a, String b) { // make me private!
 					super(a);
 					this.b = b;
 				}
